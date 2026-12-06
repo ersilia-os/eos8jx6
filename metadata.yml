@@ -23,8 +23,8 @@ Output:
 Output Dimension: 18
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Candida albicans 
-  from 17 ChEMBL- and PubChem-trained sub-models, plus a 
-  consensus score weighted by sub-model performance and training-set size.
+  from 17 ChEMBL- and PubChem-trained sub-models, plus a consensus score 
+  weighted by sub-model performance and training-set size.
 Tag:
   - Antimicrobial activity
   - ChEMBL
@@ -48,8 +48,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8jx6_v5.sif
-Model Size: 802.0
-Environment Size: 7923.0
+Model Size: 827.0
+Environment Size: 7954.0
 Image Size: 4001.06
 Computational Performance 1: 74.14
 Computational Performance 2: 65.67
