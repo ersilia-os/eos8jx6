@@ -24,12 +24,12 @@ Last packaged on 2026-11-18.
 ### Output
 - **Output Dimension:** `18`
 - **Output Consistency:** `Fixed`
-- **Interpretation:** Probability of antimicrobial activity against Candida albicans from 17 ChEMBL- and PubChem-trained sub-models, plus a quality-weighted consensus score.
+- **Interpretation:** Probability of antimicrobial activity against Candida albicans from 17 ChEMBL- and PubChem-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
 
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| consensus_score | float | high | Quality-weighted consensus across the 17 sub-models on the same rank scale as the sub-models. Calibrated against a reference library of 50K drug-like molecules so that a score of 0.65 is better than 99% of them. Recommended threshold: 0.65. |
+| consensus_score | float | high | Consensus across the 17 sub-models weighted by AUPRC lift and training-set size on the same rank scale as the sub-models. Calibrated against a reference library of 50K drug-like molecules so that a score of 0.65 is better than 99% of them. Recommended threshold: 0.65. |
 | chembl_single_point_0 | float | high | Probability from sub-model trained on ChEMBL single-point signal-based pool of 174 assays (1717 compounds). Recommended threshold: 0.65. |
 | chembl_single_point_1 | float | high | Probability from sub-model trained on ChEMBL single-point signal-based pool of 69 assays (949 compounds). Recommended threshold: 0.65. |
 | chembl_single_point_2 | float | high | Probability from sub-model trained on ChEMBL single-point signal-based pool of 101 assays (842 compounds). Recommended threshold: 0.65. |
