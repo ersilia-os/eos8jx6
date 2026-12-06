@@ -40,7 +40,7 @@ Source Code: https://github.com/ersilia-os/chembl-antimicrobial-models
 License: GPL-3.0-or-later
 Contributor: arnaucoma24
 Incorporation Date: '2026-05-19'
-Last Packaging Date: '2026-11-18'
+Last Packaging Date: '2026-12-06'
 Release: v5.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos8jx6.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos8jx6
@@ -50,9 +50,9 @@ Docker Architecture:
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8jx6_v5.sif
 Model Size: 827.0
 Environment Size: 7954.0
-Image Size: 4001.06
-Computational Performance 1: 74.14
-Computational Performance 2: 65.67
-Computational Performance 3: 70.18
-Computational Performance 4: 537.49
+Image Size: 4009.14
+Computational Performance 1: 76.89
+Computational Performance 2: 67.02
+Computational Performance 3: 73.08
+Computational Performance 4: 561.51
 Computational Performance 5: -1.0
