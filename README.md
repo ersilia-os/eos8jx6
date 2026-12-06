@@ -3,7 +3,7 @@
 Bioactivity prediction of growth inhibition in Candida albicans, trained as binary (active/inactive) classifiers from publicly available data in ChEMBL and PubChem. Independent models are trained on multiple bioactivity datasets, corresponding to single-point (Inhibition) and dose-response (MIC) assays, among others. A ranking score is provided for each model alongside a combined consensus score.
 
 This model was incorporated on 2026-05-19.
-Last packaged on 2026-11-18.
+Last packaged on 2026-12-06.
 
 ## Information
 ### Identifiers
@@ -52,11 +52,11 @@ _10 of 18 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `827`
 - **Environment Size (Mb):** `7954`
-- **Image Size (Mb):** `4001.06`
+- **Image Size (Mb):** `4009.14`
 
 **Computational Performance (seconds):**
-- 10 inputs: `74.14`
-- 100 inputs: `70.18`
+- 10 inputs: `76.89`
+- 100 inputs: `73.08`
 - 10000 inputs: `-1`
 
 ### References
