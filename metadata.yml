@@ -23,8 +23,8 @@ Output:
 Output Dimension: 18
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Candida albicans 
-  from 17 ChEMBL- and PubChem-trained sub-models, plus a quality-weighted 
-  consensus score.
+  from 17 ChEMBL- and PubChem-trained sub-models, plus a 
+  consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Antimicrobial activity
   - ChEMBL
