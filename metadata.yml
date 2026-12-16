@@ -22,10 +22,10 @@ Output:
   - Score
 Output Dimension: 18
 Output Consistency: Fixed
-Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 beats 99% of 
-  them) for antimicrobial activity against Candida albicans from 17 ChEMBL- 
-  and PubChem-trained sub-models, plus a consensus score weighted by sub-model 
-  performance and training-set size.
+Interpretation: Rank score (calibrated against 50K drug-like molecules; 0.65 
+  beats 99% of them) for antimicrobial activity against Candida albicans from 17
+  ChEMBL- and PubChem-trained sub-models, plus a consensus score weighted by 
+  sub-model performance and training-set size.
 Tag:
   - Antimicrobial activity
   - ChEMBL
@@ -50,7 +50,7 @@ Docker Architecture:
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos8jx6_v1.sif
 Model Size: 827.0
-Environment Size: 7954.0
+Environment Size: 7967.0
 Image Size: 4009.14
 Computational Performance 1: 76.89
 Computational Performance 2: 67.02
